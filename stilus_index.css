@@ -1,0 +1,55 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    display: grid;
+    margin: auto;
+    max-width: 1000px;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-areas: 
+    "h h h"
+    "n m as"
+    "f f f";
+    grid-template-rows: 100px 1fr 100px;
+    height: 70vh;
+    gap: 10px;
+}
+body >* {
+    border: 2px solid black;
+}
+header {
+    grid-area: h;
+    background-color: orange;
+}
+nav {
+    grid-area: n;
+    background-color: greenyellow;
+}
+main {
+    grid-area: m;
+    background-color: burlywood;
+}
+aside {
+    grid-area: as;
+    background-color: blue;
+}
+footer {
+    grid-area: f;
+    background-color: palevioletred;
+}
+
+@media screen and (max-width:650px){
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "n"
+        "m"
+        "as"
+        "f";
+        grid-template-rows: 0.25fr 0.25fr 1fr 0.25fr 0.25fr;
+    }
+
+}

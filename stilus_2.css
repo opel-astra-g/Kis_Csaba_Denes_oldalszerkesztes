@@ -1,0 +1,58 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+body {
+    display: grid;
+    margin: auto;
+    max-width: 1000px;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: 
+    "h h"
+    "n n"
+    "s as"
+    "a as"
+    "f f";
+    height: 70vh;
+    gap: 10px;
+}
+body >* {
+    border: 2px solid black;
+}
+header {
+    grid-area: h;
+    background-color: rgb(255, 0, 0);
+}
+nav {
+    grid-area: n;
+    background-color: rgb(56, 18, 192);
+}
+section {
+    grid-area: s;
+    background-color: rgb(228, 134, 10);
+}
+article{
+    grid-area: a;
+    background-color: rgb(129, 64, 11);
+}
+aside {
+    grid-area: as;
+    background-color: rgb(255, 0, 221);
+}
+footer {
+    grid-area: f;
+    background-color: gray;
+}
+
+@media screen and (max-width:650px) {
+    body {
+    grid-template-areas: 
+        "h h"
+        "n n"
+        "as as"
+        "s s"
+        "a a"
+        "f f";
+    }
+}
